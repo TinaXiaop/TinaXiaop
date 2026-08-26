@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.png" width="100%" alt="Banner de presentación de Paula">
+</p>
+
 # ¡Hola! Soy Paula Agustina Fernández 🐧🌸
 > **Estudiante de Ingeniería Informática** | Cursando Sistemas Operativos II 💻
 
