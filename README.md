@@ -3,12 +3,22 @@
 
 ---
 
+<table>
+  <tr>
+    <td valign="top">
+
 ### 💻 Sobre mí
-* 🎓 **Estudios:** Estudiante avanzada de Ingeniería Informática.
+* 🎓 **Estudios:** Estudiante de Ingeniería Informática.
 * ☕ **Lenguaje favorito:** Me apasiona programar en **Java** y mejorar mis habilidades día a día.
-* 🎮 **Gaming & Hobbies:** En mi tiempo libre me encontrás jugando a *Dark Souls III*, *Red Dead Redemption* y *Warcraf III*, o haciendo **dibujo digital**.
+* 🎮 **Gaming & Hobbies:** En mi tiempo libre me encontrás jugando a *Dark Souls III*, *Red Dead Redemption* y *Warcraft III*, o haciendo **dibujo digital**.
 * 📺 **Serie actual:** Viendo *Friends* ☕ (un clásico infaltable).
 
+    </td>
+    <td valign="middle" align="center">
+      <img src="./conejo.jpg" width="200" alt="Flores">
+    </td>
+  </tr>
+</table>
 ---
 
 <details>
